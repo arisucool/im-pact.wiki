@@ -19,7 +19,7 @@
         <th>設定項目</th>
     </tr>
     <tr>
-        <th>TfIllustImageClassicationFilter</th>
+        <th><a href="https://www.npmjs.com/package/@arisucool/im-pact-filter-tf-illust-image-classification" target="_blank">TfIllustImageClassicationFilter</a></th>
         <td>Tensorflow によるイラスト判定フィルタ</td>
         <td>画像</td>
         <td>×</td>

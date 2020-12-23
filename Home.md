@@ -1,4 +1,4 @@
-im pact by arisu.cool の Wiki へようこそ。
+im pact by arisu.cool 🍓 の Wiki へようこそ。
 この Wiki では、im pact の使用(運用)や開発に必要な情報を提供します。
 
 

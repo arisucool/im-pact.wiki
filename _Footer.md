@@ -1,3 +1,1 @@
-(C) arisu.cool Project.
-
-im pact プロジェクトは [arisu.cool 🍓](https://github.com/arisucool) プロジェクトの一部です
+(C) [arisu.cool 🍓](https://github.com/arisucool) Project 　--　橘ありす担当Pと皆さんによるOSSプロジェクト

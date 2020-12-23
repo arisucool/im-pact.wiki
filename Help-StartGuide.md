@@ -49,8 +49,8 @@ im pact は、幾つかの方法でデプロイに対応していますが、最
 手順 1 でデプロイされたアプリケーションをブラウザ上で開くと、ログイン画面が表示されます。
 以下の初期アカウントでログインしてください。
 
-* Username: `arisu`
-* Password: `strawberry-15`
+* Username: `admin`
+* Password: `arisu-15-ichigo`
 
 
 ----

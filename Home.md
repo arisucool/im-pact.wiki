@@ -1,5 +1,5 @@
 arisu.cool im-pact の Wiki へようこそ。
-この Wiki では、im-pact の利用(運用)や開発に必要な情報を提供します。
+この Wiki では、im-pact の使用(運用)や開発に必要な情報を提供します。
 
 
 ----

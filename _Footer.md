@@ -1,1 +1,1 @@
-(C) [arisu.cool 🍓](https://github.com/arisucool) Project 　--　橘ありす担当Pと皆さまによるOSSプロジェクト / OSS Project made by A Fan of Arisu Tachibana and Everyone.
+(C) [arisu.cool 🍓](https://github.com/arisucool) Project 　--　橘ありす担当Pと皆さまによるOSSプロジェクト / OSS Project made by A Fan of Arisu Tachibana 🍓 and Everyone.

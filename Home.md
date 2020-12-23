@@ -9,12 +9,13 @@ im pact by arisu.cool 🍓 の Wiki へようこそ。
 
 im pact (イン パクト) は、Twitter のツイートを収集するクローラおよびボットです。
 
-<div style="background: rgb(246, 248, 250) !important;">
-＜＜※ 2020年12月現在、鋭意開発中＞＞<br>
-im pact は、2020年5月より Twitter の <a href="https://twitter.com/arisucool">@arisucool]</a> にてテスト運用しております。<br>
-運用上の改善事項が見つかったため、OSSとしてソースコードを公開するにあたって、2020年冬より大部分を作り直しています。<br>
+<table><tr><td>
+<h3>2020年12月現在、再開発中</h3>
+im pact は、2020年5月より Twitter の <a href="https://twitter.com/arisucool">@arisucool</a> にてテスト運用しております。<br>
+元々、OSS プロジェクトとしてソースコードを公開する予定でしたが、<br>
+根本的に使いやすくするため、公開に先立って、2020年冬より基礎部分から作り直しています。<br>
 リリースまでいましばらくお待ちください。
-</div>
+</td></tr></table>
 
 im pact は、柔軟に設計されており、拡張も容易なため、Twitter ボット以外にも幅広い応用が可能です。
 

@@ -50,7 +50,7 @@ im pact は、幾つかの方法でデプロイに対応していますが、最
 以下の初期アカウントでログインしてください。
 
 * Username: `admin`
-* Password: `Arisu-15` (ありす-いちご)
+* Password: `arisu15` (ありす いちご)
 
 
 ----

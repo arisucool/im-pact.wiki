@@ -114,7 +114,8 @@ im pact は、幾つかの方法でデプロイに対応していますが、最
 
 im pact が皆さまのプロデュース活動や、アイマスに関係のないプロジェクトにおいても、少しでもお役に立てることを期待しています。
 
-機能リクエストや不具合報告は、 Issue や [@arisucool](https://twitter.com/arisucool] のDMにてお待ちしております。Pull Request の寄稿も歓迎です。
+機能リクエストや不具合報告は、 [Issue](https://github.com/arisucool/im-pact/issues) や、[@arisucool](https://twitter.com/arisucool) のDMにてお待ちしております。
+Pull Request の寄稿も歓迎です。
 
 
 ----

@@ -40,7 +40,7 @@
     <tr>
         <th>PostToIFTTTAction</th>
         <th>投稿系</th>
-        <td>指定した時間が経過したら次のアクションへ遷移するアクション</td>
+        <td>ツイートを IFTTT Webhook へ投稿するアクション</td>
         <td>#TODO</td>
     </tr>
 </table>

@@ -30,6 +30,22 @@
         <td>-</td>
     </tr>
     <tr>
+        <th>TweetRTsFilter</th>
+        <td>ツイートのリツイート数によるフィルタ</td>
+        <td>ツイートのRT数</td>
+        <td>×</td>
+        <td>×</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <th>TweetLikesFilter</th>
+        <td>ツイートのいいね数によるフィルタ</td>
+        <td>ツイートのいいね数</td>
+        <td>×</td>
+        <td>×</td>
+        <td>-</td>
+    </tr>
+    <tr>
         <th>TweetAuthorProfileBayesianFilter</th>
         <td>ツイートした人のプロフィールに対するベイジアンフィルタ</td>
         <td>ツイートしたユーザのプロフィール</td>

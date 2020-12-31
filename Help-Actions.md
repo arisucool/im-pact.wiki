@@ -20,12 +20,6 @@
         <td>#TODO</td>
     </tr>
     <tr>
-        <th>RetweetAction</th>
-        <th>投稿系</th>
-        <td>ツイートをリツイートするアクション</td>
-        <td>#TODO</td>
-    </tr>
-    <tr>
         <th>WaitScheduleAction</th>
         <th>待機・承認系</th>
         <td>指定したスケジュールになったら次のアクションへ遷移するアクション</td>
@@ -38,8 +32,14 @@
         <td>#TODO</td>
     </tr>
     <tr>
+        <th>RetweetAction</th>
+        <th>投稿系</th>
+        <td>ツイートをリツイートするアクション</td>
+        <td>#TODO</td>
+    </tr>
+    <tr>
         <th>PostToIFTTTAction</th>
-        <th>待機・承認系</th>
+        <th>投稿系</th>
         <td>指定した時間が経過したら次のアクションへ遷移するアクション</td>
         <td>#TODO</td>
     </tr>

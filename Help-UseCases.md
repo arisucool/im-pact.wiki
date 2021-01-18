@@ -6,11 +6,11 @@
 
 * 以下のユースケースは、あくまでもアイデアの一例です。<br>/ The following use cases are just example of ideas.
 
-* im pact は、いわゆるオートメーションシステム (広義で考えれば、IFTTT や i8n、 Home Assistant などと同等) です。各ユーザが自身のサーバに im pact とモジュールをインストール (または独自に開発) することで、各々の自由なアイデアで、オートメーションシステム/ボットを構築できます。<br>/ "im pact" is a automation system (in a broader sense, equivalent to IFTTT, i8n, Home Assistant, etc...). Each user can install the "im pact" and any module on their own server (or develop it independently), and make a bot / automation system for any use case under their free ideas.
+* im pact は、いわゆるオートメーションシステム (広義で考えれば、IFTTT や i8n、 Home Assistant などと同等) です。各ユーザが自身のサーバに im pact とモジュールをインストール (または独自に開発) することで、各々の自由なアイデアで、オートメーションシステム/ボットを構築できます。<br>/ "im pact" is a automation system (in a broader sense, equivalent to IFTTT, i8n, Home Assistant, etc...). Each user can install the "im pact" and any module on their own server (or develop it independently), and make a bot / automation system for the any use case under their free ideas.
 
 * 運用する際は、 [Twitter 社の自動化ルール](https://help.twitter.com/ja/rules-and-policies/twitter-automation) など、各社の規則を遵守してください。<br>/ When using "im pact", you must comply with the rules of each service providers such as the [Twitter Automation rules](https://help.twitter.com/en/rules-and-policies/twitter-automation).
 
-    * 例えば、Twitter 社は、機械的ないいね (Likes) を禁止しています。また、自動投稿、自動リツイート、自動フォローなどに関しても規則を設けています。もし、規則に違反すると、あなたのアカウントが凍結される恐れもあります。ご注意ください。<br> / For example, Twitter forbiddens mechanical likes. They have also rules for automatic posting, automatic retweets, automatic following, etc. If you violate those rules, your Twitter account may be banned. Please be careful.
+    * 例えば、Twitter 社は、機械的ないいね (Likes) を禁止しています。また、自動投稿、自動リツイート、自動フォローなどに関しても規則を設けています。もし、規則に違反すると、あなたのアカウントが凍結される恐れもあります。ご注意ください。<br> / For example, Twitter forbids mechanical likes. They have also rules for automatic posting, automatic retweets, automatic following, etc. If you violate those rules, your Twitter account may be banned. Please be careful.
 
     * Twitter にアプリケーション登録を行う際は、Twitter 社に対し、あなたの利用目的を正しく伝えることを強く推奨します。<br>/ When you register your application on Twitter, we strongly recommend that you tell Twitter your own use case correctly.
 

@@ -6,7 +6,7 @@
 
 * 以下のユースケースは、あくまでもアイデアの一例です。<br>/ The following use cases are just example of ideas.
 
-* im pact は、いわゆるオートメーションシステム (広義で考えれば、IFTTT や i8n などと同等) です。各ユーザが自身のサーバにモジュールをインストールしたり、独自に開発したりすることで、各々の自由なアイデアとユースケースで運用できます。<br>/ "im pact" is a automation system (in a broader sense, equivalent to IFTTT, i8n, etc...). Each user can install the module on their own server or develop it independently, and make a bot / automation system with their free ideas and use cases.
+* im pact は、いわゆるオートメーションシステム (広義で考えれば、IFTTT や i8n、 Home Assistant などと同等) です。各ユーザが自身のサーバに im pact とモジュールをインストール (または独自に開発) することで、各々の自由なアイデアで、オートメーションシステム/ボットを構築できます。<br>/ "im pact" is a automation system (in a broader sense, equivalent to IFTTT, i8n, Home Assistant, etc...). Each user can install the "im pact" and any module on their own server (or develop it independently), and make a bot / automation system for any use case under their free ideas.
 
 * 運用する際は、 [Twitter 社の自動化ルール](https://help.twitter.com/ja/rules-and-policies/twitter-automation) など、各社の規則を遵守してください。<br>/ When using "im pact", you must comply with the rules of each service providers such as the [Twitter Automation rules](https://help.twitter.com/en/rules-and-policies/twitter-automation).
 

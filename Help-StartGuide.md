@@ -35,7 +35,8 @@ im pact を構成する主な概念は、以下のとおりです。これらの
 im pact は、幾つかの方法でデプロイに対応していますが、最も容易な方法は Heroku へのデプロイです。
 
 以下のボタン (Heroku Button) をクリックすれば、数クリックで Heroku へデプロイできます。
-尚、Heroku の無料プランでも一通りの機能が動作するように設計されています。
+尚、Heroku の無料プランでも、原則、一通りの機能が動作するように設計されています。
+(但し、データベースの容量の都合上、トピック1つまでなど、制限があります。)
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/arisucool/im-pact)
 

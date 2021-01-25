@@ -39,7 +39,7 @@ im pactは、自由に拡張・開発できるシステムになっており、�
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/arisucool/im-pact)
 
-※ 2021年2月現在、Heroku の無料枠でも、一通りの機能が動作するように設計されています。但し、データベースの容量の都合上、トピック1つまでなど、制限があります。
+※ Heroku の無料枠でも、最低限、一通りの機能が動作するように設計されています。(2021年2月現在)
 
 ※ もし、あなたが既に Heroku で何らかのアプリケーションを運用している場合や、ご自身で設定を変更された場合には、Heroku の無料枠に収まらない場合があります。ご了承ください。
 

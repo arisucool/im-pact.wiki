@@ -1,6 +1,10 @@
 # 開発者用スタートガイド / Start Guide for Developers
 
-## 0. Install Requirements
+This is a start guide for development of "im pact" itself or actions and tweet filters. 
+
+Or, do you want to just use? It's easy, please see the [Start Guide for Users](Help-StartGuide).
+
+## 0. Install requirements
 
 * [Node.js](https://nodejs.org/) v14 (LTS)
 
@@ -31,6 +35,9 @@ $ sudo docker-compose up -d
 $ sudo docker-compose up --build app
 ```
 NOTE: You need to execute the above two commands of above in succesion. The first command will be launch the app, included PostgreSQL database server, and others. The seconds command will be launch the app with logging.
+
+## 5. 
+ #TODO
 
 
 

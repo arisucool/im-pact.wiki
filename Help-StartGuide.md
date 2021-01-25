@@ -1,4 +1,4 @@
-# スタートガイド
+# スタートガイド / Start Guide for Users
 
 
 ----

@@ -33,9 +33,9 @@ im pact を構成する主な概念は、以下のとおりです。これらの
 ## 1. デプロイ
 
 im pactは、自由に拡張・開発できるシステムになっており、あなたのサーバにデプロイして使用します。
-最も容易なデプロイ方法は、 Heroku というクラウドサービスを使用することです。
 
-以下のボタン (Heroku Button) をクリックすれば、数クリックで Heroku へデプロイできます。
+最も容易なデプロイ方法は、 Heroku というクラウドサービスを使用することです。
+以下のボタンをクリックすれば、数クリックでデプロイできます。
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/arisucool/im-pact)
 

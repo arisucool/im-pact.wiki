@@ -38,14 +38,15 @@ im pact は、柔軟に設計されており、各自でサーバにモジュー
 # ドキュメント
 
 ## 運用される方へ
-- [スタートガイド](Help-StartGuide)　―　はじめての使い方、基本的な概念の説明など
-- [ツイートフィルタ](Help-TweetFilters)　―　使用可能なツイートフィルタの一覧、独自のツイートフィルタの実装方法
-- [アクション](Help-Actions)　―　使用可能なアクションの一覧、独自のアクションの実装方法
-- [ユースケース](Help-Usecases)　　―　利用用途の一例 (あくまで一例であり、実際にはあなた次第です。) / Some example of use cases and precautions.
+- [スタートガイド / Start Guide for Users](Help-StartGuide)　--　はじめての使い方、基本的な概念の説明など
+- [ツイートフィルタ / Tweet Filters](Help-TweetFilters)　--　使用可能なツイートフィルタの一覧、独自のツイートフィルタの実装方法
+- [アクション / Actions](Help-Actions)　--　使用可能なアクションの一覧、独自のアクションの実装方法
+- [ユースケース / Usecases](Help-Usecases)　　--　利用用途の一例 (あくまで一例であり、実際にはあなた次第です。) / Some example of use cases and precautions.
 
 ## 開発される方へ
-- [画面構成](Dev-Screens)
-- [用語集](Dev-Words)
+- [Start Guide for Developers](Dev-StartGuide)
+- [Screens](Dev-Screens)
+- [Words](Dev-Words)
 
 
 

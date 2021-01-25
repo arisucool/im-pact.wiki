@@ -136,7 +136,7 @@ im pact が皆さまのプロデュース活動やアイマスに関係のない
 迷惑行為にならないよう、使用するサービス (Twitter など) のルールを厳守し、正しくお使いください。詳しくは、[ユースケース](Help-UseCases) をご覧ください。
 
 機能リクエストや不具合報告は、 [Issue](https://github.com/arisucool/im-pact/issues) や、[@arisucool](https://twitter.com/arisucool) のDMにてお待ちしております。
-Pull Request の寄稿も歓迎です。
+Pull Request の寄稿、ドキュメントの翻訳なども歓迎です。
 
 
 ----

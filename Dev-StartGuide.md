@@ -1,8 +1,8 @@
 # 開発者用スタートガイド / Start Guide for Developers
 
-This is a start guide for development of "im pact" itself or actions and tweet filters. 
+This is a start guide for the development of "im pact" itself or actions and tweet filters. 
 
-Or, do you want to just use? It's easy, please see the [Start Guide for Users](Help-StartGuide).
+Or, do you want to just use it? It's easy, please see the [Start Guide for Users](Help-StartGuide).
 
 ## 0. Install requirements on PC
 
@@ -15,7 +15,7 @@ Or, do you want to just use? It's easy, please see the [Start Guide for Users](H
 ## 1. Fork our repository
 
 Firstly, please fork our repository using "Fork" button at the top right of this page.
-After that, the forked repository will be appeared as repository of yours.
+After that, the forked repository has appeared as a repository of yours.
 
 ## 2. Clone your repository
 ```
@@ -34,11 +34,11 @@ NOTE: The development environment runs inside a Docker Compose container. Howeve
 $ sudo docker-compose up -d
 $ sudo docker-compose up --build app
 ```
-NOTE: You need to execute the above two commands of above in succesion. The first command will be launch the app, included PostgreSQL database server, and others. The seconds command will be launch the app with logging.
+NOTE: You need to execute the above two commands above in succession. The first command launches the app, PostgreSQL database server, and others. The second command launches the app with enabling logging.
 
 ## 5. Open web browser on Local
 
-Open web browser (We recommend using Google Chrome), and navigate to `http://localhost:4200/`
+Open the web browser (We recommend using Google Chrome), and navigate to `http://localhost:4200/`
 
 ## 6. #TODO
 

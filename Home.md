@@ -42,6 +42,7 @@ im pact は、柔軟に設計されており、各自でサーバにモジュー
 - [ツイートフィルタ / Tweet Filters](Help-TweetFilters)　--　使用可能なツイートフィルタの一覧、独自のツイートフィルタの実装方法
 - [アクション / Actions](Help-Actions)　--　使用可能なアクションの一覧、独自のアクションの実装方法
 - [ユースケース / Usecases](Help-Usecases)　　--　利用用途の一例 (あくまで一例であり、実際にはあなた次第です。) / Some example of use cases and precautions.
+- [よくある質問と回答 / FAQ)(Help-FAQ)　　--　よくある (？) 質問と回答
 
 ## 開発される方へ
 - [Start Guide for Developers](Dev-StartGuide)

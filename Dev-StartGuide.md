@@ -50,11 +50,11 @@ Open the web browser (We recommend using Google Chrome), and navigate to `http:/
 ### 6. What's next?
 
 * Basic information about development:
-    * [Development of TweetFilters](Dev-TweetFilters]  -- Let create your Tweet Filter to improve the extraction of tweets.
-    * [Development of Actions](Dev-Actions]  -- Would you like to create your Action to improve the approval process? share tweet to other services? make statistics? or... ?
+    * [Development of TweetFilters](Dev-TweetFilters)  --  Let create your Tweet Filter to improve the extraction of tweets.
+    * [Development of Actions](Dev-Actions)  --  Would you like to create your Action to improve the approval process? share tweet to other services? make statistics? or... ?
     * [Testing](Dev-Testing)  --  You can also create automated tests to improve reliability.
 * Others:
-    * [FAQ](Help FAQ)
+    * [FAQ](Help-FAQ)
 
 
 ----

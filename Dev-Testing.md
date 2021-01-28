@@ -15,30 +15,6 @@ When you developing, we recommend you to write and run the automated testing on 
 ----
 
 
-## Unit Test for Frontend
-
-Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) + [Jest](https://jestjs.io/) is available.
-(This combination is experimental for now. It may be replaced to Jest in the future.)
-
-### On Local (with your Chrome browser)
-
-Requirements: Google Chrome and [dependencies of Puppeteer](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md)
-
-```
-$ npm run test:client
-```
-
-### On Docker (with headless Chromium browser in the container)
-
-```
-$ sudo docker-compose up -d
-$ sudo docker-compose exec app npm run test:client
-```
-
-
-----
-
-
 ## Unit Test for Backend
 
 Automated testing by [Jest](https://jestjs.io/) is available.
@@ -57,6 +33,30 @@ $ sudo docker-compose exec app npm run test:server -- -- -- --watchAll
 ```
 
 (NOTE: `--` passes the following arguments to `npm` of root -> `lerna` -> `npm` of server)
+
+
+----
+
+
+## Unit Test for Frontend
+
+Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) + [Jasmine](https://jestjs.io/) is available.
+(This combination is experimental for now. It may be replaced to Jest in the future.)
+
+### On Local (with your Chrome browser)
+
+Requirements: Google Chrome and [dependencies of Puppeteer](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md)
+
+```
+$ npm run test:client
+```
+
+### On Docker (with headless Chromium browser in the container)
+
+```
+$ sudo docker-compose up -d
+$ sudo docker-compose exec app npm run test:client
+```
 
 
 ----

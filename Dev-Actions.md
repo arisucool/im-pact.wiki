@@ -1,6 +1,6 @@
 # Development of Actions
 
-本ページは開発者向けの情報です。ユーザ向け情報は [アクション / Actions](Help-Actions) をご覧ください。
+本ページは開発者向けの情報です。ユーザ向けの情報は [アクション / Actions](Help-Actions) をご覧ください。
 
 
 ----

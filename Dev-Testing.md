@@ -17,9 +17,10 @@ When you developing, we recommend you to write and run the automated testing on 
 
 ## Unit Test for Frontend
 
-Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) + [Jasmine](https://jasmine.github.io/) is available.
+Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) + [Jest](https://jestjs.io/) is available.
+(This combination is experimental for now. It may be replaced to Jest in the future.)
 
-### On local (with your Chrome browser):
+### On Local (with your Chrome browser)
 
 Requirements: Google Chrome and [dependencies of Puppeteer](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md)
 
@@ -27,7 +28,7 @@ Requirements: Google Chrome and [dependencies of Puppeteer](https://github.com/p
 $ npm run test:client
 ```
 
-### On docker (with headless Chromium browser in the container):
+### On Docker (with headless Chromium browser in the container)
 
 ```
 $ sudo docker-compose up -d
@@ -42,13 +43,13 @@ $ sudo docker-compose exec app npm run test:client
 
 Automated testing by [Jest](https://jestjs.io/) is available.
 
-### On local:
+### On Local
 
 ```
 $ npm run test:server -- -- -- --watchAll
 ```
 
-### On docker:
+### On Docker
 
 ```
 $ sudo docker-compose up -d

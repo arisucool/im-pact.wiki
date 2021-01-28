@@ -6,7 +6,7 @@ Therefore, any source codes pushed to the repository are automatically tested by
 However, the coverage of automated testing for the whole source code is still heavily insufficient.
 Please help us improve coverage.
 
-![CI on Docker](https://github.com/arisucool/im-pact/workflows/CI%20on%20Docker/badge.svg?branch=master)
+[![CI on Docker](https://github.com/arisucool/im-pact/workflows/CI%20on%20Docker/badge.svg?branch=master)](https://github.com/arisucool/im-pact/actions?query=workflow%3A%22CI+on+Docker%22+branch%3Amaster)
 [![codecov](https://codecov.io/gh/arisucool/im-pact/branch/master/graph/badge.svg?token=W6EDKDNFAT)](https://codecov.io/gh/arisucool/im-pact)
 
 When you developing, we recommend you to write and run the automated testing on your local.

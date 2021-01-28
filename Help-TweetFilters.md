@@ -113,10 +113,7 @@
 
 ## フィルタの開発・公開について
 
-パッケージを開発する際は、`npm init` コマンドでプロジェクトを作成し、パッケージ名 `im-pact-filter-***` (*** の部分は自由) のとおりに命名してください。
-開発したパッケージは、npm にて公開できます。
-
- #TODO
+--> [Development of TweetFilters](Dev-TweetFilters)
 
 
 ----

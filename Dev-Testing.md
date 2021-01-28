@@ -17,7 +17,7 @@ When you developing, we recommend you to write and run the automated testing on 
 
 ## Unit Test for Frontend
 
-Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) + Jasmine (https://jasmine.github.io/) is available.
+Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) + [Jasmine](https://jasmine.github.io/) is available.
 
 ### On local (with your Chrome browser):
 

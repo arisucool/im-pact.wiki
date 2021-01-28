@@ -1,6 +1,6 @@
 # Testing
 
-In "im pact", we are now working to improve reliability through automated testing.
+In "im pact", we have begun to work on improving reliability through automated testing.
 Therefore, any source codes pushed to the repository are automatically tested by CI (GitHub Actions).
 
 However, the coverage of automated testing for the whole source code is still heavily insufficient.

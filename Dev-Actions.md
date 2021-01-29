@@ -6,9 +6,17 @@
 ----
 
 
+## 開発チュートリアル / Tutorial of Development <a name="examples"></a>
+
+#TODO
+
+
+----
+
+
 ## アクションのサンプル / Examples of Actions <a name="examples"></a>
 
-https://github.com/arisucool/im-pact/tree/master/packages_custom/im-pact-wait-for-seconds-action
+https://github.com/arisucool/im-pact-action-wait-for-seconds
 
 
 ----

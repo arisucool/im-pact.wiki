@@ -15,7 +15,7 @@ When you developing, we recommend you to write and run the automated testing on 
 ----
 
 
-## Unit Test for Backend
+## Unit Test for Backend (server)
 
 Automated testing by [Jest](https://jestjs.io/) is available.
 
@@ -38,7 +38,7 @@ $ sudo docker-compose exec app npm run test:server -- -- -- --watchAll
 ----
 
 
-## Unit Test for Frontend
+## Unit Test for Frontend (client)
 
 Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) + [Jasmine](https://jestjs.io/) is available.
 (This combination is experimental for now. It may be replaced to Jest in the future.)

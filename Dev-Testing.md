@@ -45,11 +45,12 @@ Automated testing by [Karma](https://karma-runner.github.io/latest/index.html) +
 
 ### On Local (with your Chrome browser)
 
-Requirements: Google Chrome and [dependencies of Puppeteer](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md)
+#TODO
+<!--Requirements: Google Chrome and [dependencies of Puppeteer](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md)-->
 
-```
+<!--```
 $ npm run test:client
-```
+```-->
 
 ### On Docker (with headless Chromium browser in the container)
 

@@ -14,7 +14,7 @@
 ----
 
 
-## サンプル / Examples <a name="examples"></a>
+## リポジトリ構成とサンプル / Repository Structure and Examples <a name="examples"></a>
 
 im pact のモジュールは、以下のどちらかの方法で作成・管理できます。
 
@@ -37,8 +37,6 @@ https://github.com/arisucool/im-pact/tree/master/module_packages
 ### 単独リポジトリ / Single repository:
 
 https://github.com/arisucool/im-pact-action-wait-for-seconds
-
-※
 
 
 ----

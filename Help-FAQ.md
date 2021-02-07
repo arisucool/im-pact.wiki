@@ -41,8 +41,8 @@ Issue で質問または要望を投稿してください。または [@mugiply]
 
 "in fact" + impact
 
-このソフトウェアは、 in fact と to you for me (by 橘ありす 🍓) を聴きながら、[ある一人の](https://github.com/mugiply) ありす担当Pによって開発されました。<br>
-/ In fact, this software was developed by a fan of her while listening to "in fact" and "to you for me" (by Arisu Tachibana 🍓).
+このソフトウェアは、 [in fact](https://www.youtube.com/watch?v=G-kQNi3WAvg) と to you for me (by 橘ありす 🍓) を聴きながら、[ある一人の](https://github.com/mugiply) ありす担当Pによって開発されました。<br>
+/ In fact, this software was developed by a fan of her while listening to "[in fact](https://www.youtube.com/watch?v=G-kQNi3WAvg)" and "to you for me" (by Arisu Tachibana 🍓).
 
 ### Q. 開発目的はなんですか？
 

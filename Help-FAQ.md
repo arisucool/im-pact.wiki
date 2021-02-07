@@ -27,6 +27,12 @@
 
 "in fact" + impact
 
+このソフトウェアは、 in fact と to you for me (by 橘ありす 🍓) を聴きながら、 @mugiply によって開発されました。
+/ In fact, this software was developed by @mugiply while listening to "in fact" and "to you for me" (by Arisu Tachibana 🍓).
+
+### Q. 開発目的はなんですか？
+
+
 ### Q. なぜ Docker ベースなのですか？
 
 "im pact" は、PostgreSQL データベースや、Redis データベース、OpenAPI Generator などのソフトウェアに依存しており、開発環境でもそれらが必要です。

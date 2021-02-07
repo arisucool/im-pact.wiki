@@ -16,24 +16,29 @@
 
 ## リポジトリ構成とサンプル / Repository Structure and Examples <a name="examples"></a>
 
-im pact のモジュールは、以下のどちらかの方法で作成・管理できます。
+im pact のモジュール (アクション、ツイートフィルタ) は、以下のどちらかの方式で作成・管理できます。
 
 * モノリポ / Monorepo
-* 単一リポジトリ / Single repository
+* 単独リポジトリ / Single repository
 
 ### モノリポ / Monorepo:
 
-im pact の `module_packages/` ディレクトリ以下に `im-pact-action-***` のようなモジュールディレクトリを作成すると、モジュールが自動的に読み込まれます。
-開発作業を行いやすいでしょう。
+im pact のリポジトリ内にあなたのモジュールを含める方式です。
 
 https://github.com/arisucool/im-pact/tree/master/module_packages
 
+具体的には、im pact の `module_packages/` ディレクトリ以下に `im-pact-action-***` のようなモジュールディレクトリを作成すると、モジュールが自動的に読み込まれます。
+開発作業を行いやすいでしょう。
+
 ### 単独リポジトリ / Single repository:
 
-im pact の `package.json` に `im-pact-action-***` のように記述すると、モジュールがインストールされ、読み込まれます。
-開発作業を行うときは、im pact からあなたのモジュールのディレクトリに対し、シンボリックリンクを張る必要があります。
+あなたのモジュールのみの単独のリポジトリを作る方式です。
 
 https://github.com/arisucool/im-pact-action-wait-for-seconds
+
+具体的には、im pact の `package.json` に `im-pact-action-***` のように記述すると、モジュールがインストールされ、読み込まれます。
+開発作業を行うときは、im pact からあなたのモジュールのディレクトリに対し、シンボリックリンクを張る必要があります。
+
 
 
 ----

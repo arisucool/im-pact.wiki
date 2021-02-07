@@ -12,9 +12,9 @@
 
 ### コミットするときに `found X problems, X warnings` というエラーが表示されますが？
 
-本プロジェクトでは、コミットコメントは、Conventional Commits のルールに基づいて記述する必要があります。
+本プロジェクトでは、コミットコメントは、[Conventional Commits v1.0.0](https://www.conventionalcommits.org/ja/v1.0.0/) のルールに基づいて記述する必要があります。
 
-`git commit` コマンドの代わりに、 `npm run commit` コマンドを使うと、Commitizen が入力をお手伝いします。ぜひご利用ください。
+尚、 `git commit` コマンドの代わりに、 `npm run commit` コマンドを使うと、Commitizen が入力をお手伝いします。ぜひご利用ください。
 
 
 

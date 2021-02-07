@@ -37,7 +37,7 @@ https://github.com/arisucool/im-pact/tree/master/module_packages
 
 https://github.com/arisucool/im-pact-action-wait-for-seconds
 
-具体的には、im pact の `package.json` に `im-pact-action-***` のように記述すると、モジュールがインストールされ、読み込まれます。
+具体的には、im pact の `package.json` にて `dependencies` に `im-pact-action-***` のようにモジュールを定義すると、そのモジュールがインストールされ、読み込まれます。
 開発作業を行うときは、im pact からあなたのモジュールのディレクトリに対し、シンボリックリンクを張る必要があります。
 
 利点としては、リポジトリをシンプルに、わかりやすく保てます。

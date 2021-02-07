@@ -6,7 +6,7 @@
 ----
 
 
-## 開発チュートリアル / Tutorial of Development <a name="examples"></a>
+## チュートリアル / Tutorial <a name="examples"></a>
 
 #TODO
 
@@ -14,9 +14,10 @@
 ----
 
 
-## アクションのサンプル / Examples of Actions <a name="examples"></a>
+## サンプル / Examples <a name="examples"></a>
 
-https://github.com/arisucool/im-pact-action-wait-for-seconds
+* モノリポ / Monorepo: https://github.com/arisucool/im-pact/tree/master/module_packages
+* 単一リポジトリ / Single repository: https://github.com/arisucool/im-pact-action-wait-for-seconds
 
 
 ----

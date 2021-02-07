@@ -23,7 +23,7 @@ im pact のモジュール (アクション、ツイートフィルタ) は、�
 
 ### モノリポ / Monorepo:
 
-im pact のリポジトリ内にあなたのモジュールを含める方式です。
+im pact のリポジトリ (フォークしたリポジトリ) 内にあなたのモジュールを含める方式です。
 
 https://github.com/arisucool/im-pact/tree/master/module_packages
 

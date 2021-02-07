@@ -28,7 +28,8 @@ im pact のリポジトリ内にあなたのモジュールを含める方式で
 https://github.com/arisucool/im-pact/tree/master/module_packages
 
 具体的には、im pact の `module_packages/` ディレクトリ以下に `im-pact-action-***` のようなモジュールディレクトリを作成すると、モジュールが自動的に読み込まれます。
-開発作業を行いやすいでしょう。
+
+利点としては、開発作業を行いやすく、また、あなたのカスタマイズした im pact をひとまとめにして公開できます。
 
 ### 単独リポジトリ / Single repository:
 
@@ -39,6 +40,7 @@ https://github.com/arisucool/im-pact-action-wait-for-seconds
 具体的には、im pact の `package.json` に `im-pact-action-***` のように記述すると、モジュールがインストールされ、読み込まれます。
 開発作業を行うときは、im pact からあなたのモジュールのディレクトリに対し、シンボリックリンクを張る必要があります。
 
+利点としては、リポジトリをシンプルに保てるといえます。
 
 
 ----

@@ -8,6 +8,18 @@
 
 ----
 
+## 開発 / Development
+
+### コミットするときに `found X problems, X warnings` というエラーが表示されますが？
+
+本プロジェクトでは、コミットコメントは、Conventional Commits のルールに基づいて記述する必要があります。
+
+`git commit` コマンドの代わりに、 `npm run commit` コマンドを使うと、Commitizen が入力をお手伝いします。ぜひご利用ください。
+
+
+
+----
+
 
 ## 余談
 

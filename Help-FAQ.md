@@ -17,7 +17,8 @@ Heroku には無料枠があり、im pact はこの無料枠で一通りの機�
 
 ### Q. ◯◯ のような使い方をしたいのですが？
 
-Issue で質問または要望を投稿してください。または [@mugiply](https://twitter.com/mugiply) までメンションをください。
+[Discussions](https://github.com/arisucool/im-pact/discussions) で質問または要望を投稿してください。
+または Twitter で [@mugiply](https://twitter.com/mugiply) 宛にメンションをください。
 
 
 ----

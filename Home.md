@@ -11,7 +11,7 @@ im pact (イン パクト) は、Twitter のツイートを収集するクロー
 
 <table><tr><td>
 <h3>2020年12月現在、再開発中</h3>
-im pact は、2020年5月より Twitter の <a href="https://twitter.com/arisucool">@arisucool</a> にてテスト運用しております。<br>
+im pact は、2020年5月より Twitter の <a href="https://twitter.com/arisu_illust">@arisu_illust</a> にてテスト運用しております。<br>
 元々、OSS プロジェクトとしてソースコードを公開する予定でしたが、<br>
 根本的に使いやすくするため、公開に先立って、2020年冬より基礎部分から作り直しています。<br>
 リリースまでいましばらくお待ちください。
@@ -24,7 +24,7 @@ im pact は、柔軟に設計されており、各自でサーバにモジュー
 
 * 担当アイドルに関するイラストの収集・自動RT
     * 自動RTではなく、Discord などに自動投稿することも可能です。またギャラリーページを実装すれば、単に眺めることも可能でしょう。
-    * 運用例: [@arisucool](https://twitter.com/arisucool)
+    * 運用例: [@arisu_illust](https://twitter.com/arisu_illust)
 * 担当アイドルに関するトレンドワードの集計・グラフ化
 * デレマス総選挙ツイートの集計
 * ...

@@ -12,7 +12,7 @@ Or, do you want to just use it? It's easy, please see the [Start Guide for Users
 
 ### 0. Install requirements on PC
 
-* [Node.js](https://nodejs.org/) v14 (LTS)
+* [Node.js](https://nodejs.org/) v16 (LTS)
 
 * [Docker Desktop](https://www.docker.com/products/docker-desktop) with Docker Compose
 
@@ -31,18 +31,18 @@ $ cd im-pact/
 
 ### 3. Install dependencies on Local
 ```
-$ npm install
+$ npm install --legacy-peer-deps
 ```
 NOTE: The development environment runs inside a Docker Compose container. However, Installation of dependencies is required also to your local as follows, to enable autocomplete, formatting, and Linter in the editor (Visual Studio Code).
 
-### 4. Launch development environment using Docker Compose
+### 4. Launch the development server and the database servers
 ```
 $ sudo docker-compose up -d
-$ sudo docker-compose up --build app
+$ npm start
 ```
-NOTE: You need to execute the above two commands above in succession. The first command launches the app, PostgreSQL database server, and others. The second command launches the app with enabling logging.
+NOTE: You need to execute the above two commands above in succession. The first command launches the PostgreSQL database server and others administration tools for the database. The second command launches the app by enabling logging.
 
-### 5. Open web browser on Local
+### 5. Open the web browser on Local
 
 Open the web browser (We recommend using Google Chrome), and navigate to `http://localhost:4200/`
 
@@ -50,7 +50,7 @@ Open the web browser (We recommend using Google Chrome), and navigate to `http:/
 ### 6. What's next?
 
 * Basic information about development:
-    * [Development of TweetFilters](Dev-TweetFilters)  --  Let create your Tweet Filter to improve the extraction of tweets.
+    * [Development of TweetFilters](Dev-TweetFilters)  -- Let's create your Tweet Filter to improve the extraction of tweets.
     * [Development of Actions](Dev-Actions)  --  Would you like to create your Action to improve the approval process? share tweet to other services? make statistics? or... ?
     * [Testing](Dev-Testing)  --  You can also create automated tests to improve reliability.
 * Others:

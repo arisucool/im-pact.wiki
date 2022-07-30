@@ -38,7 +38,7 @@ NOTE: The development environment runs inside a Docker Compose container. Howeve
 ### 4. Launch the development server and the database servers
 ```
 $ sudo docker-compose up -d
-$ npm start
+$ npm run start:dev
 ```
 NOTE: You need to execute the above two commands above in succession. The first command launches the PostgreSQL database server and others administration tools for the database. The second command launches the app by enabling logging.
 
